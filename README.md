@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0185-department-top-three-salaries](https://github.com/Sayan156/LeetCode-Question/tree/master/0185-department-top-three-salaries) |
 | [0196-delete-duplicate-emails](https://github.com/Sayan156/LeetCode-Question/tree/master/0196-delete-duplicate-emails) |
 | [1164-product-price-at-a-given-date](https://github.com/Sayan156/LeetCode-Question/tree/master/1164-product-price-at-a-given-date) |
+| [1484-group-sold-products-by-the-date](https://github.com/Sayan156/LeetCode-Question/tree/master/1484-group-sold-products-by-the-date) |
 | [1527-patients-with-a-condition](https://github.com/Sayan156/LeetCode-Question/tree/master/1527-patients-with-a-condition) |
 | [1667-fix-names-in-a-table](https://github.com/Sayan156/LeetCode-Question/tree/master/1667-fix-names-in-a-table) |
 | [1693-daily-leads-and-partners](https://github.com/Sayan156/LeetCode-Question/tree/master/1693-daily-leads-and-partners) |
