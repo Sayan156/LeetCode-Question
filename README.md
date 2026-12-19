@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1164-product-price-at-a-given-date](https://github.com/Sayan156/LeetCode-Question/tree/master/1164-product-price-at-a-given-date) |
 | [1693-daily-leads-and-partners](https://github.com/Sayan156/LeetCode-Question/tree/master/1693-daily-leads-and-partners) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/Sayan156/LeetCode-Question/tree/master/1741-find-total-time-spent-by-each-employee) |
+| [1978-employees-whose-manager-left-the-company](https://github.com/Sayan156/LeetCode-Question/tree/master/1978-employees-whose-manager-left-the-company) |
 ## Sliding Window
 |  |
 | ------- |
